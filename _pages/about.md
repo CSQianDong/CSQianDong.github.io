@@ -165,31 +165,12 @@ redirect_from:
     <section class="t-section" id="publications" aria-labelledby="heading-publications">
       <div class="t-section__heading">
         <p class="t-section__index">04 / PUBLICATIONS</p>
-        <h2 id="heading-publications">Selected publications</h2>
+        <h2 id="heading-publications">Publications</h2>
         <p class="t-section__caption">Ideas, experiments, and findings.</p>
       </div>
       <div class="t-section__body">
       <p class="t-section-intro">Work on model architecture, information retrieval, and language models.</p>
-      <div class="t-featured-papers">
-        <article class="t-featured-paper">
-          <div class="t-featured-paper__meta"><span>2026</span><span class="t-venue">arXiv</span></div>
-          <div class="t-featured-paper__body">
-            <h3><a href="https://arxiv.org/abs/2603.12201">IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse <span aria-hidden="true">↗</span></a></h3>
-            <p>Accelerating sparse attention through cross-layer index reuse. Brought into production in Hy4.</p>
-            <span class="t-paper-topic">Efficient attention</span>
-          </div>
-        </article>
-        <article class="t-featured-paper">
-          <div class="t-featured-paper__meta"><span>2025</span><span class="t-venue">EMNLP</span></div>
-          <div class="t-featured-paper__body">
-            <h3><a href="https://www.arxiv.org/abs/2507.19033">SelfRACG: Enabling LLMs to Self-Express and Retrieve for Code Generation <span aria-hidden="true">↗</span></a></h3>
-            <p>Enabling language models to self-express and retrieve for code generation.</p>
-            <span class="t-paper-topic">Retrieval-augmented generation</span>
-          </div>
-        </article>
-      </div>
       <a class="t-scholar-link" href="https://scholar.google.com/citations?user=m88SZGgAAAAJ&amp;hl=en">View all publications on Google Scholar <span aria-hidden="true">↗</span></a>
-
 
       <div class="t-pub-groups">
         <details class="t-pub-group">

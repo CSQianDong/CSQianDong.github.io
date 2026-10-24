@@ -159,31 +159,12 @@ masthead: false
     <section class="t-section" id="publications" aria-labelledby="heading-publications">
       <div class="t-section__heading">
         <p class="t-section__index">04 / PUBLICATIONS</p>
-        <h2 id="heading-publications">精选论文</h2>
+        <h2 id="heading-publications">论文</h2>
         <p class="t-section__caption">想法、实验与研究成果。</p>
       </div>
       <div class="t-section__body">
       <p class="t-section-intro">研究工作涵盖模型架构、信息检索、检索增强生成与大语言模型。</p>
-      <div class="t-featured-papers">
-        <article class="t-featured-paper">
-          <div class="t-featured-paper__meta"><span>2026</span><span class="t-venue">arXiv</span></div>
-          <div class="t-featured-paper__body">
-            <h3><a href="https://arxiv.org/abs/2603.12201">IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse <span aria-hidden="true">↗</span></a></h3>
-            <p>通过跨层索引复用加速稀疏注意力，并在 Hy4 中实现生产落地。</p>
-            <span class="t-paper-topic">高效注意力</span>
-          </div>
-        </article>
-        <article class="t-featured-paper">
-          <div class="t-featured-paper__meta"><span>2025</span><span class="t-venue">EMNLP</span></div>
-          <div class="t-featured-paper__body">
-            <h3><a href="https://www.arxiv.org/abs/2507.19033">SelfRACG: Enabling LLMs to Self-Express and Retrieve for Code Generation <span aria-hidden="true">↗</span></a></h3>
-            <p>探索大语言模型的自主表达与检索能力，服务于代码生成。</p>
-            <span class="t-paper-topic">检索增强生成</span>
-          </div>
-        </article>
-      </div>
       <a class="t-scholar-link" href="https://scholar.google.com/citations?user=m88SZGgAAAAJ&amp;hl=en">在 Google Scholar 查看完整论文 <span aria-hidden="true">↗</span></a>
-
 
       <div class="t-pub-groups">
         <details class="t-pub-group">
