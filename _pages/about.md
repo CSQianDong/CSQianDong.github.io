@@ -76,8 +76,8 @@ redirect_from:
     </header>
 
     <a class="t-latest" href="#news">
-      <span class="t-latest__label"><span class="t-status-dot" aria-hidden="true"></span> LATEST <time datetime="2026-08">2026.08</time></span>
-      <span class="t-latest__text">Hy4 preview is here. Bringing IndexCache to 1M-token context.</span>
+      <span class="t-latest__label"><span class="t-status-dot" aria-hidden="true"></span> LATEST <time datetime="2026-11">2026.11</time></span>
+      <span class="t-latest__text">Tencent released Hy4 and Hy4 flash.</span>
       <span class="t-latest__arrow" aria-hidden="true">↗</span>
     </a>
 
@@ -146,6 +146,8 @@ redirect_from:
       </div>
       <div class="t-section__body">
       <ul class="t-news">
+        <li><time class="t-news__date" datetime="2026-11-16">2026.11</time><p><a href="https://hy.tencent.ai/research/hy4-flash?langVersion=en"><strong>Hy4 flash</strong></a> was released. Its KV cache is one-sixth the size of Hy4’s, reducing memory use during inference.</p></li>
+        <li><time class="t-news__date" datetime="2026-11-04">2026.11</time><p>Tencent released <a href="https://hy.tencent.ai/research/hy4?langVersion=en"><strong>Hy4</strong></a>, adding visual understanding and improving long-context reasoning over Hy4 preview.</p></li>
         <li><time class="t-news__date" datetime="2026-08">2026.08</time><p><a href="https://hy.tencent.ai/research/hy4-preview"><strong>Hy4 preview</strong></a> was released. As one of its model-architecture contributors, I helped bring our research <a href="https://arxiv.org/abs/2603.12201"><strong>IndexCache</strong></a> into production in Hy4, enabling a cost-efficient 1M-token context.</p></li>
         <li><time class="t-news__date" datetime="2026-06">2026.06</time><p>I received my <strong>Ph.D. in Computer Science and Technology</strong> from Tsinghua University.</p></li>
         <li><time class="t-news__date" datetime="2026-03">2026.03</time><p><a href="https://arxiv.org/abs/2603.12201"><strong>IndexCache</strong></a> was released, accelerating sparse attention via cross-layer index reuse.</p></li>

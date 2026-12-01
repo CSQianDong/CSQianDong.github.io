@@ -73,8 +73,8 @@ masthead: false
     </header>
 
     <a class="t-latest" href="#news">
-      <span class="t-latest__label"><span class="t-status-dot" aria-hidden="true"></span> 最新动态 <time datetime="2026-08">2026.08</time></span>
-      <span class="t-latest__text">Hy4 preview 发布，IndexCache 支持百万级上下文。</span>
+      <span class="t-latest__label"><span class="t-status-dot" aria-hidden="true"></span> 最新动态 <time datetime="2026-11">2026.11</time></span>
+      <span class="t-latest__text">腾讯发布 Hy4 和 Hy4 flash。</span>
       <span class="t-latest__arrow" aria-hidden="true">↗</span>
     </a>
 
@@ -140,6 +140,8 @@ masthead: false
       </div>
       <div class="t-section__body">
       <ul class="t-news">
+        <li><time class="t-news__date" datetime="2026-11-16">2026.11</time><p><a href="https://hy.tencent.ai/research/hy4-flash?langVersion=en"><strong>Hy4 flash</strong></a> 发布。它的 KV 缓存大小仅为 Hy4 的六分之一，降低了推理时的显存占用。</p></li>
+        <li><time class="t-news__date" datetime="2026-11-04">2026.11</time><p>腾讯发布 <a href="https://hy.tencent.ai/research/hy4?langVersion=en"><strong>Hy4</strong></a>。相比 Hy4 preview，新版本增加了视觉理解能力，也提升了长上下文理解能力。</p></li>
         <li><time class="t-news__date" datetime="2026-08">2026.08</time><p><a href="https://hy.tencent.ai/research/hy4-preview"><strong>Hy4 preview</strong></a> 发布。我是其模型架构贡献者之一，并推动我们的科研成果 <a href="https://arxiv.org/abs/2603.12201"><strong>IndexCache</strong></a> 在 Hy4 中实现生产落地，以低成本支持 1M 上下文。</p></li>
         <li><time class="t-news__date" datetime="2026-06">2026.06</time><p>博士毕业，获得清华大学<strong>计算机科学与技术博士学位</strong>。</p></li>
         <li><time class="t-news__date" datetime="2026-03">2026.03</time><p><a href="https://arxiv.org/abs/2603.12201"><strong>IndexCache</strong></a> 发布，通过跨层索引复用加速稀疏注意力。</p></li>
